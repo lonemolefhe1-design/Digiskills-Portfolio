@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lone Lame Molefhe's Portfolio</title>
+  <title>Lone Lame Molefhe|Portfolio</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -93,11 +93,25 @@
 
     <section id="contact">
       <h2>Contact</h2>
-      <p>Reach me at: lonemolefhe1@gmail.com</p>
-      <a href="https://github.com/lonemolefhe1-design">GitHub</a>
-      <a href="https://www.linkedin.com/in/Lone-Lame-Molefhe">LinkedIn</a>
-      <a href="mailto:lonemolefhe1@gmail.com">Email</a>
+      <form action="https://formsubmit.co/lonemolefhe1@gmail.com" method="POST">
+        <label>Name:</label>
+        <input type="text" name=" Name" required>
+
+        <label>Email:</label>
+        <input type="email" name="Your Email" required>
+
+        <label>Message:</label>
+        <textarea name="message" rows="5" required></textarea>
+
+        <input type="hidden" name=" _autoresponse" value="Thank you for reaching out! I will get back to you as soon as possible.">
+        <input type="hidden" name="_next" value="https://lonemolefhe1-design.github.io/Portfolio/thankyou.html">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_honey" style="display:none">
+
+        <button type="submit">Send Message</button>
+      </form>
     </section>
+    
 
   </main>
 
