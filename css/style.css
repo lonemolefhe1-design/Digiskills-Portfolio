@@ -1,0 +1,78 @@
+:root  {
+    --navy: #0a0e1a;
+    --electric-blue: #2f6fed;
+    --white: #ffffff;
+    --grey-light: #f2f4f8;
+    --grey-text: #4a5568;
+}
+body{
+    background-color: var(--grey-light);
+    color: var(--grey-text);
+    font-family: sans-serif;
+}
+section{
+    padding: 40PX 20px;
+}
+
+.logo{
+    font-family: bold;
+    color: var(--electric-blue);
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+.cta-button{
+    background-color: var(--electric-blue);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+.skills-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+.skills-card{
+    padding: 1.5rem;
+    border: 1px solid var(--electric-blue);
+    border-radius: 10px;
+    background-color: var(--white);
+}
+.projects-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+.project-card{
+    padding: 1.5rem;
+    border: 1px solid var(--electric-blue);
+    border-radius: 10px;
+    background-color: var(--white);
+}
+.project-card img{
+aspect-ratio: 16/9;
+object-fit: cover;
+width: 100%;
+border-radius: 8px;
+}
+.project-card h3{
+    margin-top: 0.75rem;
+}
+.tech-tags{
+    font-size: 0.85rem;
+    color: var(--grey-text);
+    margin-top: 0.5rem;
+}
+.nav-links{
+    display: none;
+}
+.nav-links.open{
+    display: block;
+}
+.nav-toggle{
+    display: block;
+}
